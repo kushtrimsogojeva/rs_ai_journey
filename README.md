@@ -16,16 +16,16 @@ Roadmap
 | 4     | 106–140  | Geospatial foundation models (TerraTorch, Prithvi, TerraMind)   | ⚪ |
 | 5     | 141–180  | Capstone project & paper                                        | ⚪ |
 
-## Projects
-*(added as they are finished)*
+Projects
+-
 
-## Repository structure
+Repository structure
 - `notebooks/`: daily Colab notebooks (`01_search.ipynb`, `02_geostack.ipynb`, …)
 - `notes/`: reading notes and cheat sheets
 - `weekly_log.md`: what I learned each week
 
-## Tools
+Tools
 Python · Google Colab · PyTorch · TorchGeo · TerraTorch · rasterio / xarray · asf_search · HyP3 · MintPy · ESA SNAP
 
-## Contact
-[Your name] · [LinkedIn URL] · [email]
+Contact
+Kushtrim Sogojeva · linkedin.com/in/kushtrim-sogojeva-637610100 · kushtrim.sogojeva@yahoo.com
